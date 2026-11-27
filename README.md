@@ -116,3 +116,13 @@ ForgeMesh operates x402 services of its own. They are not listed here. If that e
 ## Licenses
 
 Seller and partner records, generated feeds, badges and this README: [CC0-1.0](LICENSE). Scripts, schemas and workflows: [MIT](LICENSE-SCRIPTS).
+
+## Check your own server's trust grade
+
+Still OS publishes a live, recomputable trust grade for every MCP
+server and agent endpoint it observes.
+
+Look up yours: https://stillosdigitalholdings.com/ratings/n/YOUR-HOST
+
+Free, no account. The page also lets you get notified by email when
+that server's tool surface changes.
